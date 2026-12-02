@@ -1,0 +1,50 @@
+{
+  "available": true,
+  "provider": "BALLDONTLIE via GitHub",
+  "date": "2026-12-03",
+  "updated": "2026-12-02T07:19:16.102947+00:00",
+  "games": [
+    {
+      "away": "Washington Wizards",
+      "home": "Miami Heat",
+      "awayScore": "",
+      "homeScore": "",
+      "state": "pre",
+      "detail": "2026-12-04T00:30:00Z",
+      "period": 0,
+      "clock": "",
+      "completed": false,
+      "start": "2026-12-04T00:30:00.000Z",
+      "gameId": "21718245",
+      "cupStage": null
+    },
+    {
+      "away": "Cleveland Cavaliers",
+      "home": "Chicago Bulls",
+      "awayScore": "",
+      "homeScore": "",
+      "state": "pre",
+      "detail": "2026-12-04T01:00:00Z",
+      "period": 0,
+      "clock": "",
+      "completed": false,
+      "start": "2026-12-04T01:00:00.000Z",
+      "gameId": "21718246",
+      "cupStage": null
+    },
+    {
+      "away": "Utah Jazz",
+      "home": "Portland Trail Blazers",
+      "awayScore": "",
+      "homeScore": "",
+      "state": "pre",
+      "detail": "2026-12-04T03:00:00Z",
+      "period": 0,
+      "clock": "",
+      "completed": false,
+      "start": "2026-12-04T03:00:00.000Z",
+      "gameId": "21718248",
+      "cupStage": null
+    }
+  ]
+}
