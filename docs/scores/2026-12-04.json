@@ -1,0 +1,36 @@
+{
+  "available": true,
+  "provider": "BALLDONTLIE via GitHub",
+  "date": "2026-12-04",
+  "updated": "2026-12-03T09:14:15.268924+00:00",
+  "games": [
+    {
+      "away": "Philadelphia 76ers",
+      "home": "Atlanta Hawks",
+      "awayScore": "",
+      "homeScore": "",
+      "state": "pre",
+      "detail": "2026-12-05T00:00:00Z",
+      "period": 0,
+      "clock": "",
+      "completed": false,
+      "start": "2026-12-05T00:00:00.000Z",
+      "gameId": "24974479",
+      "cupStage": "East Quarterfinal"
+    },
+    {
+      "away": "San Antonio Spurs",
+      "home": "Dallas Mavericks",
+      "awayScore": "",
+      "homeScore": "",
+      "state": "pre",
+      "detail": "2026-12-05T02:30:00Z",
+      "period": 0,
+      "clock": "",
+      "completed": false,
+      "start": "2026-12-05T02:30:00.000Z",
+      "gameId": "24974480",
+      "cupStage": "West Quarterfinal"
+    }
+  ]
+}
