@@ -1,0 +1,36 @@
+{
+  "available": true,
+  "provider": "BALLDONTLIE via GitHub",
+  "date": "2026-12-05",
+  "updated": "2026-12-04T06:58:37.602461+00:00",
+  "games": [
+    {
+      "away": "Boston Celtics",
+      "home": "Detroit Pistons",
+      "awayScore": "",
+      "homeScore": "",
+      "state": "pre",
+      "detail": "2026-12-06T00:30:00Z",
+      "period": 0,
+      "clock": "",
+      "completed": false,
+      "start": "2026-12-06T00:30:00.000Z",
+      "gameId": "24974481",
+      "cupStage": "East Quarterfinal"
+    },
+    {
+      "away": "Memphis Grizzlies",
+      "home": "Portland Trail Blazers",
+      "awayScore": "",
+      "homeScore": "",
+      "state": "pre",
+      "detail": "2026-12-06T03:00:00Z",
+      "period": 0,
+      "clock": "",
+      "completed": false,
+      "start": "2026-12-06T03:00:00.000Z",
+      "gameId": "24974482",
+      "cupStage": "West Quarterfinal"
+    }
+  ]
+}
