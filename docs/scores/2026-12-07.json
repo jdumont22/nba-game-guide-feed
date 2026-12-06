@@ -1,0 +1,64 @@
+{
+  "available": true,
+  "provider": "BALLDONTLIE via GitHub",
+  "date": "2026-12-07",
+  "updated": "2026-12-06T10:52:41.977114+00:00",
+  "games": [
+    {
+      "away": "Miami Heat",
+      "home": "Indiana Pacers",
+      "awayScore": "",
+      "homeScore": "",
+      "state": "pre",
+      "detail": "2026-12-08T00:00:00Z",
+      "period": 0,
+      "clock": "",
+      "completed": false,
+      "start": "2026-12-08T00:00:00.000Z",
+      "gameId": "24975413",
+      "cupStage": null
+    },
+    {
+      "away": "Charlotte Hornets",
+      "home": "Toronto Raptors",
+      "awayScore": "",
+      "homeScore": "",
+      "state": "pre",
+      "detail": "2026-12-08T00:30:00Z",
+      "period": 0,
+      "clock": "",
+      "completed": false,
+      "start": "2026-12-08T00:30:00.000Z",
+      "gameId": "24975414",
+      "cupStage": null
+    },
+    {
+      "away": "Brooklyn Nets",
+      "home": "Chicago Bulls",
+      "awayScore": "",
+      "homeScore": "",
+      "state": "pre",
+      "detail": "2026-12-08T01:00:00Z",
+      "period": 0,
+      "clock": "",
+      "completed": false,
+      "start": "2026-12-08T01:00:00.000Z",
+      "gameId": "24975415",
+      "cupStage": null
+    },
+    {
+      "away": "Golden State Warriors",
+      "home": "New Orleans Pelicans",
+      "awayScore": "",
+      "homeScore": "",
+      "state": "pre",
+      "detail": "2026-12-08T01:00:00Z",
+      "period": 0,
+      "clock": "",
+      "completed": false,
+      "start": "2026-12-08T01:00:00.000Z",
+      "gameId": "24975416",
+      "cupStage": null
+    }
+  ]
+}
