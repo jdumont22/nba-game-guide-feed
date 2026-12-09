@@ -2,7 +2,7 @@
   "available": true,
   "provider": "BALLDONTLIE via GitHub",
   "date": "2026-12-08",
-  "updated": "2026-12-09T05:22:06.466828+00:00",
+  "updated": "2026-12-09T19:17:29.149242+00:00",
   "games": [
     {
       "away": "Boston Celtics",
@@ -23,11 +23,11 @@
       "home": "Memphis Grizzlies",
       "awayScore": "109",
       "homeScore": "91",
-      "state": "in",
-      "detail": "4th Qtr",
+      "state": "post",
+      "detail": "Final",
       "period": 4,
-      "clock": "Q4 :25.1",
-      "completed": false,
+      "clock": "",
+      "completed": true,
       "start": "2026-12-09T02:30:00.000Z",
       "gameId": "25175305",
       "cupStage": "West Semifinal"
