@@ -1,0 +1,22 @@
+{
+  "available": true,
+  "provider": "BALLDONTLIE via GitHub",
+  "date": "2026-12-11",
+  "updated": "2026-12-10T08:23:11.953449+00:00",
+  "games": [
+    {
+      "away": "San Antonio Spurs",
+      "home": "Boston Celtics",
+      "awayScore": "",
+      "homeScore": "",
+      "state": "pre",
+      "detail": "2026-12-12T01:00:00Z",
+      "period": 0,
+      "clock": "",
+      "completed": false,
+      "start": "2026-12-12T01:00:00.000Z",
+      "gameId": "25248214",
+      "cupStage": "Championship"
+    }
+  ]
+}
