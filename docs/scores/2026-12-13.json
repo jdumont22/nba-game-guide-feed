@@ -1,0 +1,92 @@
+{
+  "available": true,
+  "provider": "BALLDONTLIE via GitHub",
+  "date": "2026-12-13",
+  "updated": "2026-12-12T08:57:43.921296+00:00",
+  "games": [
+    {
+      "away": "Boston Celtics",
+      "home": "Brooklyn Nets",
+      "awayScore": "",
+      "homeScore": "",
+      "state": "pre",
+      "detail": "2026-12-13T20:00:00Z",
+      "period": 0,
+      "clock": "",
+      "completed": false,
+      "start": "2026-12-13T20:00:00.000Z",
+      "gameId": "21718258",
+      "cupStage": null
+    },
+    {
+      "away": "Toronto Raptors",
+      "home": "Oklahoma City Thunder",
+      "awayScore": "",
+      "homeScore": "",
+      "state": "pre",
+      "detail": "2026-12-13T20:30:00Z",
+      "period": 0,
+      "clock": "",
+      "completed": false,
+      "start": "2026-12-13T20:30:00.000Z",
+      "gameId": "21718259",
+      "cupStage": null
+    },
+    {
+      "away": "Detroit Pistons",
+      "home": "Indiana Pacers",
+      "awayScore": "",
+      "homeScore": "",
+      "state": "pre",
+      "detail": "2026-12-13T22:00:00Z",
+      "period": 0,
+      "clock": "",
+      "completed": false,
+      "start": "2026-12-13T22:00:00.000Z",
+      "gameId": "21718260",
+      "cupStage": null
+    },
+    {
+      "away": "Houston Rockets",
+      "home": "Chicago Bulls",
+      "awayScore": "",
+      "homeScore": "",
+      "state": "pre",
+      "detail": "2026-12-13T23:00:00Z",
+      "period": 0,
+      "clock": "",
+      "completed": false,
+      "start": "2026-12-13T23:00:00.000Z",
+      "gameId": "21718261",
+      "cupStage": null
+    },
+    {
+      "away": "LA Clippers",
+      "home": "San Antonio Spurs",
+      "awayScore": "",
+      "homeScore": "",
+      "state": "pre",
+      "detail": "2026-12-14T00:00:00Z",
+      "period": 0,
+      "clock": "",
+      "completed": false,
+      "start": "2026-12-14T00:00:00.000Z",
+      "gameId": "21718262",
+      "cupStage": null
+    },
+    {
+      "away": "New Orleans Pelicans",
+      "home": "Sacramento Kings",
+      "awayScore": "",
+      "homeScore": "",
+      "state": "pre",
+      "detail": "2026-12-14T02:00:00Z",
+      "period": 0,
+      "clock": "",
+      "completed": false,
+      "start": "2026-12-14T02:00:00.000Z",
+      "gameId": "21718263",
+      "cupStage": null
+    }
+  ]
+}
