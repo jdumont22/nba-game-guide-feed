@@ -2,7 +2,7 @@
   "available": true,
   "provider": "BALLDONTLIE via GitHub",
   "date": "2026-12-22",
-  "updated": "2026-12-23T03:42:01.572197+00:00",
+  "updated": "2026-12-23T10:58:47.034917+00:00",
   "games": [
     {
       "away": "Toronto Raptors",
@@ -35,13 +35,13 @@
     {
       "away": "Dallas Mavericks",
       "home": "Golden State Warriors",
-      "awayScore": "",
-      "homeScore": "",
-      "state": "pre",
-      "detail": "2026-12-23T03:30:00Z",
-      "period": 0,
+      "awayScore": "128",
+      "homeScore": "118",
+      "state": "post",
+      "detail": "Final",
+      "period": 4,
       "clock": "",
-      "completed": false,
+      "completed": true,
       "start": "2026-12-23T03:30:00.000Z",
       "gameId": "21718334",
       "cupStage": null
