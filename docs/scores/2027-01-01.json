@@ -1,0 +1,92 @@
+{
+  "available": true,
+  "provider": "BALLDONTLIE via GitHub",
+  "date": "2027-01-01",
+  "updated": "2026-12-31T11:40:41.512053+00:00",
+  "games": [
+    {
+      "away": "San Antonio Spurs",
+      "home": "Washington Wizards",
+      "awayScore": "",
+      "homeScore": "",
+      "state": "pre",
+      "detail": "2027-01-01T22:00:00Z",
+      "period": 0,
+      "clock": "",
+      "completed": false,
+      "start": "2027-01-01T22:00:00.000Z",
+      "gameId": "21718407",
+      "cupStage": null
+    },
+    {
+      "away": "Orlando Magic",
+      "home": "Detroit Pistons",
+      "awayScore": "",
+      "homeScore": "",
+      "state": "pre",
+      "detail": "2027-01-02T00:30:00Z",
+      "period": 0,
+      "clock": "",
+      "completed": false,
+      "start": "2027-01-02T00:30:00.000Z",
+      "gameId": "21718408",
+      "cupStage": null
+    },
+    {
+      "away": "LA Clippers",
+      "home": "Toronto Raptors",
+      "awayScore": "",
+      "homeScore": "",
+      "state": "pre",
+      "detail": "2027-01-02T00:30:00Z",
+      "period": 0,
+      "clock": "",
+      "completed": false,
+      "start": "2027-01-02T00:30:00.000Z",
+      "gameId": "21718409",
+      "cupStage": null
+    },
+    {
+      "away": "Philadelphia 76ers",
+      "home": "Milwaukee Bucks",
+      "awayScore": "",
+      "homeScore": "",
+      "state": "pre",
+      "detail": "2027-01-02T01:00:00Z",
+      "period": 0,
+      "clock": "",
+      "completed": false,
+      "start": "2027-01-02T01:00:00.000Z",
+      "gameId": "21718410",
+      "cupStage": null
+    },
+    {
+      "away": "Dallas Mavericks",
+      "home": "Houston Rockets",
+      "awayScore": "",
+      "homeScore": "",
+      "state": "pre",
+      "detail": "2027-01-02T01:30:00Z",
+      "period": 0,
+      "clock": "",
+      "completed": false,
+      "start": "2027-01-02T01:30:00.000Z",
+      "gameId": "21718411",
+      "cupStage": null
+    },
+    {
+      "away": "Boston Celtics",
+      "home": "Utah Jazz",
+      "awayScore": "",
+      "homeScore": "",
+      "state": "pre",
+      "detail": "2027-01-02T02:30:00Z",
+      "period": 0,
+      "clock": "",
+      "completed": false,
+      "start": "2027-01-02T02:30:00.000Z",
+      "gameId": "21718412",
+      "cupStage": null
+    }
+  ]
+}
